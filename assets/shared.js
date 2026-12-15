@@ -149,6 +149,11 @@
         var f = form.elements[o.getAttribute('data-show')];
         if (f) o.textContent = f.value;
       });
+      // Filled part of each slider track, for browsers without a native fill
+      form.querySelectorAll('input[type=range]').forEach(function (r) {
+        var min = +r.min || 0, max = +r.max || 100;
+        r.style.setProperty('--p', ((r.value - min) / (max - min) * 100).toFixed(2) + '%');
+      });
     }
 
     form.addEventListener('input', function () { showValues(); calc(); });
