@@ -13,7 +13,7 @@ Built by Rift Media. Not the business's official site.
 |---|---|---|
 | `/` | Cover | "Your homepage, three ways." Links to designs 1-3, asks for a 1, 2 or 3 reply |
 | `/concepts/a/` | 1, Manual | Paper and ink, Barlow + Barlow Condensed, BMW blue, all-sharp |
-| `/concepts/b/` | 2, Bay | Workshop charcoal, monochrome (bone CTAs, no accent colour), Archivo medium, cinematic hero band, fader sliders |
+| `/concepts/b/` | 2, Bay | Workshop charcoal, Archivo, shop yellow, full-bleed photography |
 | `/concepts/c/` | 3, Diagnose | White and graphite, Satoshi, warning-light red, tool-first |
 
 All three share identical facts, the shop's own photos, and `assets/shared.js`:
