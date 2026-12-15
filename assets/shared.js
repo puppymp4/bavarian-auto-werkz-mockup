@@ -149,6 +149,11 @@
         var f = form.elements[o.getAttribute('data-show')];
         if (f) o.textContent = f.value;
       });
+      // Filled part of each slider track, for browsers without a native fill
+      form.querySelectorAll('input[type=range]').forEach(function (r) {
+        var min = +r.min || 0, max = +r.max || 100;
+        r.style.setProperty('--p', ((r.value - min) / (max - min) * 100).toFixed(2) + '%');
+      });
     }
 
     form.addEventListener('input', function () { showValues(); calc(); });
@@ -156,6 +161,22 @@
     showValues();
     calc();
   });
+
+  /* ---------- Sticky action bar ----------
+     <nav data-dock> shows (body.dock-on) only while none of the [data-dock-hide]
+     sections are on screen, so it never doubles up with the hero or booking buttons.
+     body.top-on marks the first of them (the hero) being on screen. */
+  var dock = document.querySelector('[data-dock]');
+  var dockHide = document.querySelectorAll('[data-dock-hide]');
+  if (dock && dockHide.length && 'IntersectionObserver' in window) {
+    var seen = [];
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { seen[Array.prototype.indexOf.call(dockHide, e.target)] = e.isIntersecting; });
+      document.body.classList.toggle('dock-on', seen.indexOf(true) === -1);
+      document.body.classList.toggle('top-on', seen[0] === true);
+    });
+    dockHide.forEach(function (el, i) { seen[i] = true; io.observe(el); });
+  }
 
   /* ---------- Code lookup ----------
      Their own reference list, carried over word for word. Rendered with DOM nodes,
