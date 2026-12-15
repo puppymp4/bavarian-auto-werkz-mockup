@@ -4,326 +4,92 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Bavarian Auto Werkz | BMW and European service in Fresno (concept A)</title>
-<meta name="description" content="Family-owned BMW and European specialist in Fresno, CA. Maintenance, diagnostics, engine and transmission work, performance tuning.">
+<title>Bavarian Auto Werkz | Three homepage designs</title>
+<meta name="description" content="Three homepage designs for Bavarian Auto Werkz, prepared by Rift Media.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F2F1EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,800&family=Barlow+Condensed:wght@600;700&display=swap" onload="this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,800&family=Barlow+Condensed:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/a.css">
-<link rel="preload" as="image" href="/assets/img/tech-at-work.webp" imagesrcset="/assets/img/tech-at-work-720.webp 720w, /assets/img/tech-at-work.webp 1440w" imagesizes="(max-width: 860px) 100vw, 58vw">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,800&family=Barlow+Condensed:wght@600;700&display=swap" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,800&family=Barlow+Condensed:wght@600;700&display=swap"></noscript>
+<style>
+  :root { --paper: #F2F1EC; --ink: #151515; --ink-2: #55534E; --line: #CFCCC3; --accent: #1C69D4; --ease: cubic-bezier(.16,1,.3,1); }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.6 'Barlow', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; caret-color: var(--accent); scrollbar-color: var(--line) transparent; }
+  ::selection { background: var(--accent); color: #fff; }
+  ::-webkit-scrollbar-thumb { background: var(--line); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  img { display: block; max-width: 100%; height: auto; }
+  .num { font-variant-numeric: tabular-nums; }
+  .wrap { max-width: 1312px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; border-bottom: 1px solid var(--line); }
+  .mark { display: inline-flex; flex-direction: column; line-height: 1; }
+  .mark b { font: italic 800 1.5rem/0.9 'Barlow', sans-serif; letter-spacing: -0.01em; }
+  .mark span { font: 600 .6875rem/1 'Barlow', sans-serif; letter-spacing: .42em; margin-top: 4px; }
+  .by { font-size: .9375rem; color: var(--ink-2); }
+  .intro { padding: 64px 0 48px; display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end; }
+  h1 { font: 700 clamp(3rem, 7vw, 6rem)/1 'Barlow Condensed', 'Arial Narrow', sans-serif; margin: 0; letter-spacing: -0.005em; text-wrap: balance; }
+  .intro p { color: var(--ink-2); margin: 0; max-width: 44ch; }
+  .tiles { list-style: none; margin: 0; padding: 0 0 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .tile a { display: block; text-decoration: none; }
+  .shot { overflow: hidden; border: 1px solid var(--ink); background: #ddd; }
+  .shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; transition: transform .9s var(--ease); }
+  .tile a:hover .shot img { transform: scale(1.03); }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; padding-top: 16px; }
+  .n { grid-row: span 3; font: 700 3.5rem/0.9 'Barlow Condensed', sans-serif; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .meta h2 { font: 600 2rem/1.05 'Barlow Condensed', sans-serif; margin: 0; }
+  .meta p { margin: 0; color: var(--ink-2); font-size: 1rem; }
+  .open { font-weight: 600; font-size: 1rem; text-decoration: underline; }
+  .ask { border-top: 2px solid var(--ink); padding: 32px 0 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px 48px; }
+  .ask p { margin: 0; font: 600 clamp(1.75rem, 3.2vw, 2.5rem)/1.1 'Barlow Condensed', sans-serif; }
+  .ask small { font-size: .9375rem; color: var(--ink-2); max-width: 52ch; }
+  .foot { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: .875rem; color: var(--ink-2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  @media (max-width: 960px) {
+    .intro { grid-template-columns: 1fr; gap: 16px; padding: 40px 0 32px; }
+    .tiles { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 480px) { .by { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .shot img { transition: none; } }
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="site-head">
-  <div class="wrap">
-    <a class="mark" href="/" aria-label="Bavarian Auto Werkz, home"><b>BAVARIAN</b><span>AUTO WERKZ</span></a>
-    <nav class="nav" data-nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#e85">E85 mixer</a>
-      <a href="#codes">Code lookup</a>
-      <a href="#book">Hours</a>
-    </nav>
-    <a class="head-call num" href="tel:+15595704201">(559) 570-4201</a>
-    <a class="btn btn-primary" href="#book">Book service</a>
-    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Menu">Menu</button>
-  </div>
+<header class="wrap top">
+  <span class="mark" aria-label="Bavarian Auto Werkz"><b>BAVARIAN</b><span>AUTO WERKZ</span></span>
+  <span class="by">Prepared by Rift Media</span>
 </header>
 
-<main id="main">
-
-  <section class="hero" aria-labelledby="h1">
-    <div class="wrap">
-      <div>
-        <p class="hero-eyebrow">BMW and European specialists &middot; Fresno</p>
-        <h1 id="h1">Oil service to engine-out.</h1>
-        <p class="hero-sub">Family-owned for 15+ years. BMW first, plus Mercedes-AMG, Audi and Porsche. Straight answers before any wrench turns.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#book">Book service</a>
-          <a class="btn btn-line num" href="tel:+15595704201">Call (559) 570-4201</a>
-        </div>
-      </div>
-      <figure class="hero-photo">
-        <img src="/assets/img/tech-at-work.webp" srcset="/assets/img/tech-at-work-720.webp 720w, /assets/img/tech-at-work.webp 1440w" sizes="(max-width: 860px) 100vw, 58vw" width="1440" height="1440" alt="A technician in a cap and glasses reaching into a BMW engine bay under an engine support bar." fetchpriority="high">
-        <figcaption>Engine support bar in, intake side open.</figcaption>
-      </figure>
-    </div>
+<main class="wrap">
+  <section class="intro" aria-labelledby="h1">
+    <h1 id="h1">Your homepage, three ways.</h1>
+    <p>Same shop, same facts, and every photo is your own. Each design works, so tap around: the E85 mixer, the code lookup and the booking form are all live.</p>
   </section>
 
-  <section class="facts" aria-label="Shop details">
-    <div class="wrap">
-      <div class="fact">
-        <h2>Hours</h2>
-        <p class="num">Mon-Fri 8 AM - 6 PM<br>Sat 9 AM - 4 PM<br>Sun closed</p>
-        <p class="open-dot" data-open-status></p>
-      </div>
-      <div class="fact">
-        <h2>Call the shop</h2>
-        <p><a class="num" href="tel:+15595704201">(559) 570-4201</a><br><a href="mailto:bavarian.autowerkz@gmail.com">bavarian.autowerkz@gmail.com</a></p>
-      </div>
-      <div class="fact">
-        <h2>Makes</h2>
-        <p>BMW and M cars. Mercedes-AMG, Audi, Porsche.</p>
-      </div>
-      <div class="fact">
-        <h2>Who we are</h2>
-        <p>Family owned. Started in a small garage, 15+ years ago.</p>
-      </div>
-    </div>
+  <ul class="tiles">
+    <li class="tile"><a href="/concepts/a/">
+      <div class="shot"><img src="/assets/img/cover-a.webp" srcset="/assets/img/cover-a-640.webp 640w, /assets/img/cover-a.webp 1200w" sizes="(max-width: 960px) 100vw, 33vw" width="1200" height="750" alt="Design 1 preview: a light homepage with the headline Oil service to engine-out and a photo of a technician working in an engine bay."></div>
+      <div class="meta"><span class="n" aria-hidden="true">1</span><h2>Manual</h2><p>Clean and technical, like a BMW spec sheet. Light, calm and easy to trust.</p><span class="open">Open design 1</span></div>
+    </a></li>
+    <li class="tile"><a href="/concepts/b/">
+      <div class="shot"><img src="/assets/img/cover-b.webp" srcset="/assets/img/cover-b-640.webp 640w, /assets/img/cover-b.webp 1200w" sizes="(max-width: 960px) 100vw, 33vw" width="1200" height="750" alt="Design 2 preview: a dark full-screen photo of a Laguna Seca Blue M4 with the headline Fresno's BMW specialists."></div>
+      <div class="meta"><span class="n" aria-hidden="true">2</span><h2>Bay</h2><p>Dark and photo-first. Opens on the Laguna Seca Blau M4 under the shop lights.</p><span class="open">Open design 2</span></div>
+    </a></li>
+    <li class="tile"><a href="/concepts/c/">
+      <div class="shot"><img src="/assets/img/cover-c.webp" srcset="/assets/img/cover-c-640.webp 640w, /assets/img/cover-c.webp 1200w" sizes="(max-width: 960px) 100vw, 33vw" width="1200" height="750" alt="Design 3 preview: a dark header with the question What is your BMW telling you and a fault code lookup box."></div>
+      <div class="meta"><span class="n" aria-hidden="true">3</span><h2>Diagnose</h2><p>Built around the check engine light. The code lookup is the first thing people see.</p><span class="open">Open design 3</span></div>
+    </a></li>
+  </ul>
+
+  <section class="ask" aria-label="Pick one">
+    <p>Which one feels like your shop? Just reply 1, 2 or 3.</p>
+    <small>Each design works on phones and computers. Every photo, service and set of hours comes from your current site.</small>
   </section>
-
-  <section class="sec" id="services" aria-labelledby="services-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="services-h">What comes through the door.</h2>
-        <p>Genuine BMW parts or approved alternatives, on dealer-level diagnostic equipment. Every job gets a quote for your car first.</p>
-      </div>
-      <div class="spec">
-        <div class="spec-row">
-          <h3>BMW maintenance</h3>
-          <ul><li>BMW-approved synthetic oil changes</li><li>Brake service and inspection</li><li>Transmission and differential service</li><li>Cooling system</li><li>Air and cabin filters</li></ul>
-          <p class="basis">Quoted per car</p>
-        </div>
-        <div class="spec-row">
-          <h3>Diagnostics</h3>
-          <ul><li>Complete system scans</li><li>Electrical diagnosis</li><li>Engine performance analysis</li><li>Transmission diagnostics</li><li>ABS and safety systems</li><li>Pre-purchase inspections</li></ul>
-          <p class="basis">Quoted per car</p>
-        </div>
-        <div class="spec-row">
-          <h3>Engine and transmission</h3>
-          <ul><li>Timing chain service</li><li>Valve cover gaskets</li><li>Water pump and thermostat</li><li>Transmission rebuilds</li><li>Engine rebuilds and modifications</li></ul>
-          <p class="basis">Custom quote</p>
-        </div>
-        <div class="spec-row">
-          <h3>Performance tuning</h3>
-          <ul><li>ECU tuning and remapping</li><li>Turbocharger upgrades</li><li>Exhaust</li><li>Intake and intercooler</li><li>Suspension</li><li>Flex-fuel setups</li></ul>
-          <p class="basis">Quoted per car</p>
-        </div>
-        <div class="spec-row">
-          <h3>Mercedes-AMG, Audi, Porsche</h3>
-          <ul><li>Mercedes-Benz maintenance</li><li>Audi service and repair</li><li>Porsche performance service</li><li>European diagnostics</li><li>Performance modifications</li></ul>
-          <p class="basis">Quoted per car</p>
-        </div>
-        <div class="spec-row">
-          <h3>Emergency</h3>
-          <ul><li>Same-day emergency repairs</li><li>Priority scheduling</li><li>Towing and roadside coordination</li><li>After-hours consultations</li></ul>
-          <p class="basis">Call for pricing</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec work" id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="work-h">On the mat, then in the car.</h2>
-        <p>Big jobs start the same way here. Every part laid out and checked before it goes in.</p>
-      </div>
-
-      <div class="job job-a">
-        <figure class="f1">
-          <img src="/assets/img/turbo-kit-mat.webp" srcset="/assets/img/turbo-kit-mat-720.webp 720w, /assets/img/turbo-kit-mat.webp 1440w" sizes="(max-width: 860px) 50vw, 55vw" width="1440" height="1440" loading="lazy" alt="A single-turbo kit laid out on a shop mat: turbo, exhaust manifold, charge pipes, intake filter and boxed parts.">
-        </figure>
-        <figure class="f2">
-          <img src="/assets/img/turbo-kit-installed.webp" srcset="/assets/img/turbo-kit-installed-720.webp 720w, /assets/img/turbo-kit-installed.webp 1440w" sizes="(max-width: 860px) 50vw, 40vw" width="1440" height="1440" loading="lazy" alt="The single turbo installed in the engine bay of a white BMW.">
-        </figure>
-        <div class="job-text">
-          <h3>Single-turbo conversion</h3>
-          <p>Turbo, manifold, charge piping and an upgraded in-tank fuel pump. Staged on the mat, then bolted in.</p>
-        </div>
-      </div>
-
-      <div class="job job-b">
-        <figure class="f1">
-          <img src="/assets/img/amg-turbos-bench.webp" srcset="/assets/img/amg-turbos-bench-720.webp 720w, /assets/img/amg-turbos-bench.webp 1440w" sizes="(max-width: 860px) 50vw, 40vw" width="1440" height="1440" loading="lazy" alt="A pair of turbochargers with their manifold housings resting on a wooden workbench.">
-        </figure>
-        <figure class="f2">
-          <img src="/assets/img/amg-hot-vee.webp" srcset="/assets/img/amg-hot-vee-720.webp 720w, /assets/img/amg-hot-vee.webp 1440w" sizes="(max-width: 860px) 50vw, 55vw" width="1440" height="1440" loading="lazy" alt="A Mercedes-AMG twin-turbo V8 with both turbos removed, exhaust ports open in the center of the engine.">
-        </figure>
-        <div class="job-text">
-          <h3>Mercedes-AMG twin-turbo V8</h3>
-          <p>Both turbos out of the hot vee and on the bench.</p>
-        </div>
-      </div>
-
-      <div class="job job-c">
-        <figure class="f1">
-          <img src="/assets/img/suspension-mat.webp" srcset="/assets/img/suspension-mat-720.webp 720w, /assets/img/suspension-mat.webp 1440w" sizes="(max-width: 860px) 100vw, 66vw" width="1440" height="1440" loading="lazy" alt="Yellow shock absorbers, blue coil springs and control arms laid out on a Snap-on mat.">
-        </figure>
-        <div class="job-text">
-          <h3>Suspension, staged</h3>
-          <p>Dampers, springs and control arms checked on the mat before install.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="band-h">
-    <img src="/assets/img/shop-floor.webp" srcset="/assets/img/shop-floor-720.webp 720w, /assets/img/shop-floor.webp 1430w" sizes="100vw" width="1430" height="1432" loading="lazy" alt="Inside the shop: a white Porsche 911 Turbo, a red Corvette C8 on gold wheels and a green Lamborghini Huracán under the Bavarian Werks wall sign.">
-    <div class="wrap">
-      <h2 id="band-h">BMW first. Not BMW only.</h2>
-      <p>A 911 Turbo, a C8 and a Huracán under the sign. BMW is the specialty, and the European exotics come through too.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="e85" aria-labelledby="e85-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="e85-h">Mix the tank your tune expects.</h2>
-        <p>Running flex fuel on an N54, N55, S55 or B58? Enter what is in the tank now and the blend you want. You get exact gallons of E85 and pump gas to fill to full.</p>
-      </div>
-      <form class="sheet" data-e85 novalidate>
-        <div class="sheet-fields">
-          <div class="field"><label for="tank">Tank size</label><small>Full capacity</small><div class="unit"><input id="tank" name="tank" type="number" inputmode="decimal" min="1" max="50" step="0.1" value="16"><span>gal</span></div></div>
-          <div class="field"><label for="level">Fuel in the tank now</label><small>Gauge reading</small><div class="unit"><input id="level" name="level" type="number" inputmode="numeric" min="0" max="100" step="1" value="25"><span>%</span></div></div>
-          <div class="field"><label for="cur">Blend in the tank now</label><small>E10 = 10</small><div class="unit"><input id="cur" name="cur" type="number" inputmode="numeric" min="0" max="100" step="1" value="10"><span>%</span></div></div>
-          <div class="field"><label for="target">Blend you want</label><small>What the tune expects</small><div class="unit"><input id="target" name="target" type="number" inputmode="numeric" min="0" max="85" step="1" value="30"><span>%</span></div></div>
-          <div class="field"><label for="e85v">Real ethanol in your E85</label><small>Pumps run 70 to 85</small><div class="unit"><input id="e85v" name="e85" type="number" inputmode="numeric" min="50" max="85" step="1" value="85"><span>%</span></div></div>
-          <div class="field"><label for="pump">Ethanol in pump gas</label><small>Usually 10</small><div class="unit"><input id="pump" name="pump" type="number" inputmode="numeric" min="0" max="15" step="1" value="10"><span>%</span></div></div>
-        </div>
-        <div class="sheet-out" aria-live="polite">
-          <div class="out"><p>E85 first</p><strong><span data-out="e85">4.3</span><small>gal</small></strong></div>
-          <div class="out"><p>Then pump gas</p><strong><span data-out="pump">7.7</span><small>gal</small></strong></div>
-          <div class="out out-final"><p>You end up at</p><strong data-out="final">E30</strong></div>
-        </div>
-        <div class="tank">
-          <div class="tank-bar" role="img" aria-label="Tank fill: fuel already in the tank, then E85, then pump gas">
-            <span data-seg="cur"></span><span data-seg="e85"></span><span data-seg="pump"></span>
-          </div>
-          <ul class="tank-key">
-            <li><i style="background:#55534E"></i>Already in the tank</li>
-            <li><i style="background:#1C69D4"></i>E85</li>
-            <li><i style="background:#A9A59B"></i>Pump gas</li>
-          </ul>
-          <p class="tank-note" data-out="note">Add the E85 first, then fill to full with pump gas.</p>
-        </div>
-      </form>
-      <p class="sheet-warn">Reference only. Ethanol needs a proper flex-fuel tune and a fuel system that can keep up, and pump E85 changes with the season, so test what you buy. We set up and tune flex-fuel cars in the shop.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="codes" aria-labelledby="codes-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="codes-intro">
-        <h2 id="codes-h">Check engine light on?</h2>
-        <p>Type the code from your scanner. This quick list covers common BMW codes. For anything else, we read every module in the shop.</p>
-      </div>
-      <div>
-        <form class="code-form-wrap" data-codes data-book-href="#book">
-          <div class="code-form">
-            <label for="code">Fault code</label>
-            <input id="code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="P0171" maxlength="8">
-            <button type="submit">Look up</button>
-          </div>
-          <div class="chips"><span>Common:</span>
-            <button type="button" data-code="P0171">P0171</button>
-            <button type="button" data-code="P0300">P0300</button>
-            <button type="button" data-code="P1014">P1014</button>
-            <button type="button" data-code="P2177">P2177</button>
-            <button type="button" data-code="U0100">U0100</button>
-          </div>
-          <div data-code-result aria-live="polite" hidden></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="bay-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="bay-h">From the bay.</h2>
-        <p>Every photo on this page is the shop's own.</p>
-      </div>
-      <ul class="grid6">
-        <li><figure><img src="/assets/img/m4-laguna-seca-720.webp" width="720" height="720" loading="lazy" alt="A Laguna Seca Blue BMW M4 with its hood open in the shop."><figcaption class="cap">Laguna Seca Blau M4.</figcaption></figure></li>
-        <li><figure><img src="/assets/img/individual-plate-720.webp" width="720" height="720" loading="lazy" alt="BMW Individual paint plate on blue paint, reading Laguna Seca Blau."><figcaption class="cap">Its BMW Individual paint plate.</figcaption></figure></li>
-        <li><figure><img src="/assets/img/e92-m3-lift-720.webp" width="720" height="960" loading="lazy" alt="A silver E92 BMW M3 coupe on a two-post lift with the hood up."><figcaption class="cap">E92 M3 on the lift.</figcaption></figure></li>
-        <li><figure><img src="/assets/img/engine-hoist-720.webp" width="720" height="720" loading="lazy" alt="An engine pulled from a car, hanging from a shop crane next to the open engine bay."><figcaption class="cap">Engine out on the crane.</figcaption></figure></li>
-        <li><figure><img src="/assets/img/huracan-engine-720.webp" width="720" height="960" loading="lazy" alt="A white Lamborghini Huracán with the engine cover open."><figcaption class="cap">Huracán V10, cover off.</figcaption></figure></li>
-        <li><figure><img src="/assets/img/transmission-drop-720.webp" width="720" height="960" loading="lazy" alt="A transmission lowered on a jack from under a car on the lift."><figcaption class="cap">Transmission dropped from below.</figcaption></figure></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec book" id="book" aria-labelledby="book-h">
-    <div class="wrap">
-      <div class="book-info">
-        <h2 id="book-h">Book service.</h2>
-        <p>Tell us the car and what it is doing. We reply within 24 hours, or call and talk to the shop.</p>
-        <dl>
-          <dt>Phone</dt><dd><a href="tel:+15595704201">(559) 570-4201</a></dd>
-          <dt>Email</dt><dd><a href="mailto:bavarian.autowerkz@gmail.com">bavarian.autowerkz@gmail.com</a></dd>
-          <dt>Mon-Fri</dt><dd>8 AM - 6 PM</dd>
-          <dt>Saturday</dt><dd>9 AM - 4 PM</dd>
-          <dt>Sunday</dt><dd>Closed</dd>
-          <dt>Area</dt><dd>Fresno and around</dd>
-        </dl>
-        <p class="open-dot" data-open-status></p>
-      </div>
-      <form class="form" data-book>
-        <div><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div><label for="f-phone">Phone <em>(optional)</em></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-        <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div><label for="f-vehicle">Model and year</label><input id="f-vehicle" name="vehicle" type="text" placeholder="2016 M4" required></div>
-        <div><label for="f-service">Service</label>
-          <select id="f-service" name="service" required>
-            <option value="">Choose one</option>
-            <option>Routine maintenance</option><option>Oil change</option><option>Brake service</option>
-            <option>Diagnostic / check engine</option><option>Performance tuning</option><option>Engine repair</option>
-            <option>Transmission service</option><option>Electrical issues</option><option>Pre-purchase inspection</option><option>Other</option>
-          </select></div>
-        <div><label for="f-urgency">How soon <em>(optional)</em></label>
-          <select id="f-urgency" name="urgency">
-            <option value="">Choose one</option>
-            <option>Routine, can wait a week</option><option>Should be done soon</option><option>Urgent, within a few days</option><option>Emergency, car not drivable</option>
-          </select></div>
-        <div><label for="f-mileage">Mileage <em>(optional)</em></label><input id="f-mileage" name="mileage" type="text" inputmode="numeric"></div>
-        <div><label for="f-contact">Best way to reach you <em>(optional)</em></label>
-          <select id="f-contact" name="preferred-contact">
-            <option value="">Choose one</option><option>Phone call</option><option>Email</option><option>Either</option>
-          </select></div>
-        <div class="full"><label for="f-msg">What is it doing? <em>(optional)</em></label><textarea id="f-msg" name="message"></textarea></div>
-        <div class="full"><label for="f-time">Best time <em>(optional)</em></label>
-          <select id="f-time" name="preferred-time">
-            <option value="">Choose one</option><option>Morning, 8 AM - 12 PM</option><option>Afternoon, 12 PM - 6 PM</option><option>Anytime during business hours</option>
-          </select></div>
-        <button class="btn btn-primary" type="submit">Book service</button>
-        <p class="form-note">Concept preview. This form is not connected yet.</p>
-        <p data-book-done tabindex="-1" hidden></p>
-      </form>
-    </div>
-  </section>
-
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <div>
-      <a class="mark" href="/" aria-label="Bavarian Auto Werkz, home"><b>BAVARIAN</b><span>AUTO WERKZ</span></a>
-      <p style="margin-top:16px;color:var(--ink-2)">BMW and European specialists. Family owned, Fresno, CA.</p>
-    </div>
-    <div>
-      <h2>Contact</h2>
-      <ul><li><a class="num" href="tel:+15595704201">(559) 570-4201</a></li><li><a href="mailto:bavarian.autowerkz@gmail.com">bavarian.autowerkz@gmail.com</a></li><li>Fresno, CA</li></ul>
-    </div>
-    <div>
-      <h2>Hours</h2>
-      <ul class="num"><li>Mon-Fri 8 AM - 6 PM</li><li>Sat 9 AM - 4 PM</li><li>Sun closed</li></ul>
-    </div>
-    <div>
-      <h2>Site</h2>
-      <ul><li><a href="#services">Services</a></li><li><a href="#e85">E85 mixer</a></li><li><a href="#codes">Code lookup</a></li><li><a href="#book">Book service</a></li></ul>
-    </div>
-    <p class="legal"><span>&copy; <span data-year>2026</span> Bavarian Auto Werkz</span><span>Concept redesign by Rift Media. Not the live site.</span></p>
-  </div>
+<footer class="wrap foot">
+  <span>Concept preview by Rift Media. Not connected to your live site or inbox.</span>
+  <a href="https://riftmedia.cc">riftmedia.cc</a>
 </footer>
-
-<nav class="switch" aria-label="Design concepts"><span>Concept</span><a href="/" aria-current="page">A</a><a href="/concepts/b/">B</a><a href="/concepts/c/">C</a></nav>
-
-<script src="/assets/shared.js" defer></script>
 </body>
 </html>
