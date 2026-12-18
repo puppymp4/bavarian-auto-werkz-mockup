@@ -1,6 +1,5 @@
 {
   "redirects": [
-    { "source": "/concepts", "destination": "/", "permanent": false },
-    { "source": "/concepts/:path*", "destination": "/", "permanent": false }
+    { "source": "/concepts(.*)", "destination": "/", "permanent": false }
   ]
 }
