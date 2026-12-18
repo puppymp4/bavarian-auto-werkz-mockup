@@ -1,4 +1,4 @@
-/* Bavarian Auto Werkz concept build - shared behaviour for all three concepts.
+/* Bavarian Auto Werkz concept build - shared behaviour.
    Markup contract: data-nav-toggle / data-nav, form[data-e85], form[data-codes],
    form[data-book], [data-open-status], [data-year]. */
 (function () {

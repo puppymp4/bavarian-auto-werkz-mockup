@@ -1,4 +1,4 @@
-/* Concept B - "Bay"
+/* Bavarian Auto Werkz - "Bay" design
    Ground: warm workshop charcoal. Justified by the photography: dark bays under fluorescent
    tubes and parts on black mats run edge to edge without a white frame around them.
    Palette: ground #161513, ground-2 #1F1E1B, ground-3 #2A2825, text #EEECE6, text-2 #A8A49B,
@@ -6,7 +6,7 @@
    the original shop yellow). #1A4B9E buttons, #0F3170 E85 block, #2B66C6 slider fill, #8FB8F0 text on dark.
    Type: Archivo only. Wordmark expanded 125, display 112 at 700, body 100 at 400. Sentence case.
    Radius rule: photos and panels square, controls (buttons, inputs, chips) fully round.
-   Depth: colour blocks only, no shadows except the floating switcher. */
+   Depth: colour blocks only, no shadows. */
 
 :root {
   --g: #161513;
@@ -317,7 +317,7 @@ p { margin: 0; text-wrap: pretty; }
 @media (max-width: 520px) { .form { grid-template-columns: 1fr; } }
 
 /* ---------- Footer ---------- */
-.foot { border-top: 1px solid var(--line); padding: 64px 0 104px; }
+.foot { border-top: 1px solid var(--line); padding: 64px 0; }
 .foot .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
 .foot h2 { font-size: .8125rem; font-stretch: 100%; font-weight: 700; color: var(--t2); margin-bottom: 12px; letter-spacing: .04em; }
 .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: .9375rem; }
@@ -336,11 +336,8 @@ p { margin: 0; text-wrap: pretty; }
   }
   .dock .btn { min-height: 48px; padding: 0 12px; }
   .dock-on .dock { transform: none; visibility: visible; transition: transform .35s var(--ease); }
-  .switch { transition: bottom .35s var(--ease), opacity .25s, visibility 0s; }
-  .top-on .switch { opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s .25s; }
-  .dock-on .switch { bottom: calc(80px + env(safe-area-inset-bottom)); }
   .nav-open .dock { visibility: hidden; }
-  .foot { padding-bottom: 168px; }
+  .foot { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 600px) {
   .sec { padding: 72px 0; }
@@ -378,12 +375,6 @@ p { margin: 0; text-wrap: pretty; }
   .book-photo { aspect-ratio: 16 / 11; }
   .book-body { padding: 48px var(--gut) 64px; }
 }
-
-/* ---------- Concept switcher ---------- */
-.switch { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: #EEECE6; color: var(--g); font: 600 .8125rem var(--f); box-shadow: 0 8px 24px rgba(0,0,0,.35); }
-.switch span { padding: 0 8px 0 12px; color: #5E5A52; }
-.switch a { min-width: 40px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; text-decoration: none; padding: 0 12px; }
-.switch a[aria-current] { background: var(--acc); color: #fff; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

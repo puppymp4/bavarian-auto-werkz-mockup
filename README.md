@@ -1,24 +1,21 @@
 # Bavarian Auto Werkz - concept redesign
 
-Spec homepage concepts for Bavarian Auto Werkz, a family-owned BMW and European specialist in Fresno, CA.
+Spec homepage for Bavarian Auto Werkz, a family-owned BMW and European specialist in Fresno, CA.
 Built by Rift Media. Not the business's official site.
 
 - Phone: (559) 570-4201
 - Email: bavarian.autowerkz@gmail.com
 - Current site: https://bavarianautowerks.com/
 
-## Concepts
+## Design
 
-| Path | Concept | Ground / type / accent |
-|---|---|---|
-| `/` | Cover | "Your homepage, three ways." Links to designs 1-3, asks for a 1, 2 or 3 reply |
-| `/concepts/a/` | 1, Manual | Paper and ink, Barlow + Barlow Condensed, BMW blue, all-sharp |
-| `/concepts/b/` | 2, Bay | Workshop charcoal, Archivo, deep BMW blue accent, full-bleed photography, sticky Call / Book bar on phones |
-| `/concepts/c/` | 3, Diagnose | White and graphite, Satoshi, warning-light red, tool-first |
+One homepage at `/`: the "Bay" design. Workshop charcoal, Archivo, deep BMW blue accent,
+full-bleed photography, sticky Call / Book bar on phones. Old `/concepts/...` links redirect to `/` (`vercel.json`).
 
-All three share identical facts, the shop's own photos, and `assets/shared.js`:
-corrected E85 mixer (fill-to-full math), fault code lookup (the shop's own code list, rendered as text),
-open/closed status from published hours, mobile menu, booking form.
+Features (`assets/shared.js`): corrected E85 mixer (fill-to-full math), fault code lookup
+(the shop's own code list, rendered as text), open/closed status from published hours, mobile menu, booking form.
+
+The earlier three-design showcase (cover page + designs 1-3) is kept at git tag `three-designs`.
 
 ## Placeholders
 
